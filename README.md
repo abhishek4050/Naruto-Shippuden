@@ -7,7 +7,6 @@ Hacktoberfest, in its 10th year, is a month-long celebration of open source soft
 * Organize an event
 * Mentor others
 * Donate directly to open source projects
-
 <br>
 <br>
 
